@@ -78,6 +78,10 @@ img,svg{display:block}
 .brand-text small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:4px}
 .header-link{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;letter-spacing:.04em;text-decoration:none;color:var(--gold-hi);border:1px solid var(--line-strong);background:rgba(226,178,84,.06);padding:8px 12px;border-radius:999px;transition:background .2s,transform .2s;white-space:nowrap}
 .header-link:hover{background:rgba(226,178,84,.14);transform:translateY(-1px)}
+.header-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.visitor-pill{display:inline-flex;align-items:center;gap:9px;padding:5px 11px 5px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(28,23,20,.8);color:var(--cream-dim);line-height:1;max-width:100%}
+.visitor-cap{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.visitor-pill img{display:block;height:22px;width:auto;max-width:100%;border-radius:4px}
 
 /* ---------- hero ---------- */
 .hero{text-align:center;padding:58px 0 34px;position:relative;isolation:isolate}
@@ -210,7 +214,13 @@ img,svg{display:block}
 </svg>
       <span class="brand-text"><strong>Prize Bounty Hunter</strong><small>by Ddonghae</small></span>
     </a>
-    <a class="header-link" href="https://ddonghae2.github.io/" target="_blank" rel="noopener noreferrer">Korean No-Login Prizes <span aria-hidden="true">↗</span></a>
+    <div class="header-right">
+      <div class="visitor-pill" aria-label="Visitors today and total">
+        <span class="visitor-cap"><span aria-hidden="true">👀</span> Visitors</span>
+        <img src="https://hits.sh/ddonghae2.github.io/bounty-hunter.svg?view=today-total&amp;label=TODAY%20%2F%20TOTAL&amp;labelColor=1c1714&amp;color=e2b254" alt="Visitors today / total" width="138" height="20" referrerpolicy="no-referrer" onerror="this.closest('.visitor-pill').style.display='none'">
+      </div>
+      <a class="header-link" href="https://ddonghae2.github.io/" target="_blank" rel="noopener noreferrer">Korean No-Login Prizes <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
 </header>
 
