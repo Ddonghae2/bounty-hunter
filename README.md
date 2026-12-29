@@ -37,4 +37,4 @@ Each card in `index.html` is pre-rendered inside `#bounty-grid`, so the listings
 
 - Prizes and deadlines belong to each host and can change; always confirm the official rules on the host's page before entering.
 - Deadlines marked with `~` on a card are date-level estimates; times shown without `~` were confirmed from the host's page.
-- Last updated: 2026-12-28 (KST).
+- Last updated: 2026-12-29 (KST).
