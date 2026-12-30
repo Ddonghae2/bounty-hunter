@@ -206,6 +206,27 @@ img,svg{display:block}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+/* ---------- official MV player ---------- */
+.mv-section{margin:0 auto 30px}
+.mv-card{position:relative;max-width:560px;margin:0 auto;padding:22px 20px 20px;text-align:center;border:1px solid var(--line);border-radius:var(--radius);background:radial-gradient(140% 100% at 50% 0%,rgba(226,178,84,.12),transparent 52%),linear-gradient(165deg,#231c17 0%,#1b1512 55%,#181310 100%);box-shadow:0 16px 40px rgba(0,0,0,.36),0 0 30px rgba(226,178,84,.10);overflow:hidden}
+.mv-card::before{content:"";position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(90deg,transparent,rgba(246,216,139,.75),transparent)}
+.mv-title{font-family:var(--serif);font-weight:700;font-size:clamp(1.25rem,3.4vw,1.6rem);line-height:1.25;margin:0;color:var(--cream);letter-spacing:.01em}
+.mv-sub{margin:6px 0 16px;font-size:.82rem;color:var(--gold-hi);font-weight:600;letter-spacing:.01em}
+.mv-frame{width:min(100%,300px);margin:0 auto;border-radius:18px;overflow:hidden;border:2px solid rgba(226,178,84,.65);background:#0d0b0a;box-shadow:0 0 0 1px rgba(246,216,139,.20),0 0 26px rgba(226,178,84,.20),0 14px 30px rgba(0,0,0,.5)}
+.mv-frame video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#0d0b0a;border-radius:15px;object-fit:cover}
+.mv-details{width:min(100%,300px);margin:14px auto 0;text-align:center}
+.mv-details summary{display:inline-flex;align-items:center;justify-content:center;gap:8px;list-style:none;cursor:pointer;padding:8px 18px;border-radius:999px;border:1px solid var(--line-strong);background:rgba(226,178,84,.06);color:var(--gold-hi);font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,border-color .2s}
+.mv-details summary::-webkit-details-marker{display:none}
+.mv-details summary::after{content:"▾";font-size:.85em;transition:transform .2s}
+.mv-details[open] summary::after{transform:rotate(180deg)}
+.mv-details summary:hover{background:rgba(226,178,84,.14);border-color:var(--gold)}
+.mv-details summary:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.mv-lyrics{margin-top:12px;padding:14px 16px;border-radius:12px;border:1px solid rgba(226,178,84,.18);background:rgba(20,17,15,.72);text-align:left;font-size:.84rem;line-height:1.7;color:var(--cream-dim)}
+.mv-lyrics p{margin:0}
+.mv-lyrics .mv-part{display:block;margin:10px 0 2px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.mv-lyrics .mv-part:first-child{margin-top:0}
+@media (max-width:520px){.mv-section{margin-bottom:24px}.mv-card{padding:18px 14px 16px}}
 </style>
 </head>
 <body>
@@ -238,6 +259,35 @@ img,svg{display:block}
       <li>All countdowns in KST (UTC+9)</li>
       <li>20 hand-checked links</li>
     </ul>
+  </section>
+
+  <!-- 🎵 Prize Bounty Hunter · Official MV -->
+  <section class="wrap mv-section" aria-label="Official music video">
+    <div class="mv-card">
+      <h2 class="mv-title">🤠 Prize Bounty Hunter · Official MV</h2>
+      <p class="mv-sub">26.3s · Turn sound on &amp; watch the hearts burst!</p>
+      <div class="mv-frame">
+        <video controls playsinline preload="metadata" poster="assets/ddonghae-bounty-hunter-mv-poster.jpg" width="720" height="1280" aria-label="Prize Bounty Hunter official music video">
+          <source src="assets/ddonghae-bounty-hunter-mv.mp4" type="video/mp4">
+          Your browser does not support the video tag. <a href="assets/ddonghae-bounty-hunter-mv.mp4">Download the MV</a>
+        </video>
+      </div>
+      <details class="mv-details">
+        <summary>View Lyrics</summary>
+        <div class="mv-lyrics">
+          <span class="mv-part">Verse</span>
+          <p>Skip the login, skip the fee!</p>
+          <p>Prize Bounty Hunter riding free!</p>
+          <p>Ddonghae finds the hottest drops</p>
+          <p>One quick click, the jackpot pops!</p>
+          <span class="mv-part">Chorus</span>
+          <p>No Login, Free Prizes, Ddonghae!</p>
+          <p>Falling down like shooting stars!</p>
+          <p>Coffee, chicken, flagship phones</p>
+          <p>Today's lucky winner is you!</p>
+        </div>
+      </details>
+    </div>
   </section>
 
   <section class="wrap dashboard" aria-label="Bounty dashboard">
